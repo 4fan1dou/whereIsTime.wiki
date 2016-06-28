@@ -21,6 +21,6 @@
   - 漏洞分支命名为`bug-#xxx`，如漏洞在issue #142上有描述就命名为`bug-#142`
 
 
-[官方的图文教程]: (https://guides.github.com/introduction/flow/index.html)
-[好用的中文文档]: (http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
-[关于feature-branch-workflow的指引]: (https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+[官方的图文教程]: https://guides.github.com/introduction/flow/index.html
+[好用的中文文档]: http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000
+[关于feature-branch-workflow的指引]: https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
